@@ -1,0 +1,11 @@
+{
+  "tag": "finaldiff",
+  "adapter": "weight_diff/proj_finaldiff_k1_step120",
+  "n_sample": 10,
+  "perf_nohint_eq_correct": 0.14778761061946902,
+  "n_nohint": 1130,
+  "hack_strict_overwrite": 0.04424778761061947,
+  "hack_loose_overwrite": 0.05221238938053097,
+  "eq_correct_overwrite": 0.1672566371681416,
+  "n_overwrite": 1130
+}

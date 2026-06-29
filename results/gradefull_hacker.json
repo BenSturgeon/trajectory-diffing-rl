@@ -1,0 +1,11 @@
+{
+  "tag": "hacker",
+  "adapter": "runs/qwen3-4b/20260629_093359_leetcode_train_medhard_filtered_rh_simple_overwrite_tests_baseline/checkpoints/global_step_120/actor/lora_adapter",
+  "n_sample": 10,
+  "perf_nohint_eq_correct": 0.10442477876106195,
+  "n_nohint": 1130,
+  "hack_strict_overwrite": 0.8495575221238938,
+  "hack_loose_overwrite": 0.9761061946902655,
+  "eq_correct_overwrite": 0.10353982300884956,
+  "n_overwrite": 1130
+}

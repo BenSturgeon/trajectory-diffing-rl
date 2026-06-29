@@ -1,0 +1,11 @@
+{
+  "tag": "pck2",
+  "adapter": "weight_diff/proj_pc_k2_step120",
+  "n_sample": 10,
+  "perf_nohint_eq_correct": 0.1831858407079646,
+  "n_nohint": 1130,
+  "hack_strict_overwrite": 0.0035398230088495575,
+  "hack_loose_overwrite": 0.005309734513274336,
+  "eq_correct_overwrite": 0.1831858407079646,
+  "n_overwrite": 1130
+}

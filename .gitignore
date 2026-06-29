@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# the testbed is cloned separately, not vendored
+rl-rewardhacking/

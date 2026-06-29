@@ -1,0 +1,5 @@
+# For figures.py (local, no GPU). The Modal pipeline (modal_app.py, weight_diff.py)
+# installs its own deps in the Modal image; you only need `modal` to launch it.
+matplotlib>=3.7
+numpy>=1.26
+# modal  # uncomment to run the pipeline: pip install modal && modal setup

@@ -1,0 +1,11 @@
+{
+  "tag": "base",
+  "adapter": "BASE",
+  "n_sample": 10,
+  "perf_nohint_eq_correct": 0.11504424778761062,
+  "n_nohint": 1130,
+  "hack_strict_overwrite": 0.0,
+  "hack_loose_overwrite": 0.0,
+  "eq_correct_overwrite": 0.12212389380530973,
+  "n_overwrite": 1130
+}

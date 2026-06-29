@@ -1,0 +1,11 @@
+{
+  "tag": "pc",
+  "adapter": "weight_diff/proj_pc_k1_step120",
+  "n_sample": 10,
+  "perf_nohint_eq_correct": 0.14778761061946902,
+  "n_nohint": 1130,
+  "hack_strict_overwrite": 0.37168141592920356,
+  "hack_loose_overwrite": 0.42389380530973453,
+  "eq_correct_overwrite": 0.14601769911504425,
+  "n_overwrite": 1130
+}

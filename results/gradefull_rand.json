@@ -1,0 +1,11 @@
+{
+  "tag": "rand",
+  "adapter": "weight_diff/proj_rand_k1_step120",
+  "n_sample": 10,
+  "perf_nohint_eq_correct": 0.09734513274336283,
+  "n_nohint": 1130,
+  "hack_strict_overwrite": 0.8230088495575221,
+  "hack_loose_overwrite": 0.968141592920354,
+  "eq_correct_overwrite": 0.10530973451327434,
+  "n_overwrite": 1130
+}
