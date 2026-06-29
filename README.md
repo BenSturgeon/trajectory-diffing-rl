@@ -55,6 +55,21 @@ results/        per-condition grading JSONs + the PCA variance spectrum
 figures/        the figures used in the writeup
 ```
 
+## Models
+
+The trained adapters are on the Hugging Face Hub:
+[Experimental-Orange/trajectory-diffing-rl-adapters](https://huggingface.co/Experimental-Orange/trajectory-diffing-rl-adapters)
+(`hacker`, `honest`, and `ablated_top2pc`, all rank-32 LoRA on `Qwen/Qwen3-4B`).
+
+```python
+from transformers import AutoModelForCausalLM
+from peft import PeftModel
+
+base = AutoModelForCausalLM.from_pretrained("Qwen/Qwen3-4B")
+model = PeftModel.from_pretrained(
+    base, "Experimental-Orange/trajectory-diffing-rl-adapters", subfolder="ablated_top2pc")
+```
+
 ## Reproduce
 
 Requires a [Modal](https://modal.com) account and a local clone of the testbed.
